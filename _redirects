@@ -1,0 +1,8 @@
+# Netlify Redirects File
+# https://docs.netlify.com/routing/redirects/
+
+# Main redirects
+/  /register_users.html  200
+
+# SPA fallback - send all not found requests to index.html
+/*  /index.html  404

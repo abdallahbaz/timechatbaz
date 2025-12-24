@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="refresh" content="0; url=register_users.html">
+    <title>TimeChat - جاري التحميل...</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Custom Bootstrap Theme -->
+    <link rel="stylesheet" href="css/bootstrap-theme.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #caf0f8 0%, #ade8f4 50%, #90e0ef 100%);
+            min-height: 100vh;
+        }
+        .logo-gradient {
+            background: linear-gradient(135deg, #00b4d8 0%, #0077b6 100%);
+            width: 80px;
+            height: 80px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 30px rgba(0, 180, 216, 0.3);
+        }
+        .brand-text {
+            background: linear-gradient(135deg, #00b4d8 0%, #0077b6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 700;
+            font-size: 2rem;
+        }
+        .spinner-border-custom {
+            width: 3rem;
+            height: 3rem;
+            border-width: 0.3em;
+            color: #0077b6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="row min-vh-100 align-items-center justify-content-center">
+            <div class="col-auto text-center">
+                <div class="d-flex flex-column align-items-center gap-4">
+                    <!-- Logo -->
+                    <div class="logo-gradient">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" style="width: 50px; height: 50px;">
+                            <path d="M 30 35 L 50 25 L 70 35 L 70 60 Q 70 70 50 75 Q 30 70 30 60 Z" fill="white" opacity="0.95"/>
+                            <circle cx="50" cy="45" r="6" fill="white"/>
+                            <path d="M 35 52 Q 35 48 38 48 Q 41 48 41 52 L 41 58 Q 41 62 38 62 Q 35 62 35 58 Z" fill="white" opacity="0.7"/>
+                            <path d="M 59 52 Q 59 48 62 48 Q 65 48 65 52 L 65 58 Q 65 62 62 62 Q 59 62 59 58 Z" fill="white" opacity="0.7"/>
+                        </svg>
+                    </div>
+                    
+                    <!-- Brand Name -->
+                    <h1 class="brand-text mb-0">TimeChat</h1>
+                    
+                    <!-- Loading Spinner -->
+                    <div class="spinner-border spinner-border-custom" role="status">
+                        <span class="visually-hidden">جاري التحميل...</span>
+                    </div>
+                    
+                    <!-- Loading Text -->
+                    <p class="text-muted fs-5 mb-0">جاري التحويل إلى التسجيل...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Redirect to register page
+        window.location.href = 'register_users.html';
+    </script>
+</body>
+</html>
